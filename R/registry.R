@@ -118,6 +118,7 @@ run_method <- function(method, data_by_product, cfg) {
 #' @param cfg Parsed YAML config (list).
 #' @keywords internal
 #' @noRd
+#' @export
 run_method.default <- function(method, data_by_product, cfg) {
   stop("No run_method method implemented for class: ",
        paste(class(method), collapse = ", "), call. = FALSE)

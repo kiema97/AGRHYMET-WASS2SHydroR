@@ -46,6 +46,7 @@ Imports:
     yaml,
     yardstick
 Suggests:
+    curl,
     pkgdown,
     ggplot2,
     ecmwfr,

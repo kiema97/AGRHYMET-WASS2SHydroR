@@ -32,3 +32,5 @@
 # ^README\.Rmd$
 # ^README\.html$
 # ^README_files$
+
+^UTILISATION_SST\.md$

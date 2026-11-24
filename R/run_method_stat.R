@@ -14,6 +14,7 @@
 #'   `final_test`, `scores`, `leaderboards`).
 #' @seealso [wass2s_run_basins_stat()], [wass2s_run_basin_mods_stat()]
 #' @keywords internal
+#' @export
 run_method.method_stat <- function(method, data_by_product, cfg) {
   wass2s_run_pipeline_stat(data_by_product, cfg)
 }
