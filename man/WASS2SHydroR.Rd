@@ -22,6 +22,11 @@ Useful links:
 \author{
 \strong{Maintainer}: Arsène Kiema \email{kiema.arsene@cilss.int}
 
+Authors:
+\itemize{
+  \item Arsène Kiema \email{kiema.arsene@cilss.int}
+}
+
 Other contributors:
 \itemize{
   \item Abdou Ali \email{abou.ali@cilss.int} [contributor]
